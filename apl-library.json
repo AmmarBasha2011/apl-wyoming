@@ -1,0 +1,20 @@
+{
+  "name": "wyoming",
+  "package": "wyoming",
+  "version": "1.0.0",
+  "title": "مكتبة wyoming للغة APL",
+  "description": "مكتبة wyoming للغة APL. كلمات عربية للغة APL تلف حزمة wyoming.",
+  "entry": "wyoming_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "wyoming"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "wyoming"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-wyoming"
+}
